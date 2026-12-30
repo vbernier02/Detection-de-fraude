@@ -1,0 +1,15 @@
+pyspark==3.5.3
+pandas
+numpy
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+
+loguru
+pip
+python-dotenv
+ruff
+tqdm
+typer
+-e .

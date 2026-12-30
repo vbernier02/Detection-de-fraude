@@ -1,0 +1,41 @@
+modele,variable,importance
+Random Forest,errorBalanceOrig,0.34808182793845516
+Random Forest,oldbalanceOrg,0.17176473856825988
+Random Forest,origEmptied,0.12672498442027333
+Random Forest,newbalanceOrig,0.0886501636665406
+Random Forest,amount,0.07744667226212122
+Random Forest,type_vec_TRANSFER,0.04147213303877112
+Random Forest,type_vec_PAYMENT,0.03578940341086425
+Random Forest,errorBalanceDest,0.024484628273027876
+Random Forest,step,0.02350051859103419
+Random Forest,destZero,0.014872685510869177
+Random Forest,type_vec_CASH_OUT,0.013645876679370974
+Random Forest,newbalanceDest,0.012391660828289502
+Random Forest,oldbalanceDest,0.01097180591620428
+Random Forest,type_vec_CASH_IN,0.010081445839863833
+Random Forest,type_vec_DEBIT,0.0001214550560545905
+Hybride,features_raw_errorBalanceOrig,0.3120035077342747
+Hybride,features_raw_oldbalanceOrg,0.12278537803731375
+Hybride,distance,0.1120209707936783
+Hybride,features_raw_origEmptied,0.09786247652562445
+Hybride,features_raw_newbalanceOrig,0.07499420735889535
+Hybride,features_raw_amount,0.05184207668299495
+Hybride,cluster_vec_7,0.03416651062802907
+Hybride,cluster_vec_1,0.03054010559830946
+Hybride,features_raw_type_vec_CASH_OUT,0.023728177651723668
+Hybride,features_raw_type_vec_PAYMENT,0.022516020398660803
+Hybride,features_raw_destZero,0.01929699563152153
+Hybride,features_raw_errorBalanceDest,0.01720016186637897
+Hybride,cluster_vec_0,0.01656223196001097
+Hybride,features_raw_type_vec_CASH_IN,0.014999045716054149
+Hybride,features_raw_type_vec_TRANSFER,0.014940845648016477
+Hybride,features_raw_newbalanceDest,0.014434207950863774
+Hybride,features_raw_step,0.013636855799667417
+Hybride,features_raw_oldbalanceDest,0.0034216525148933873
+Hybride,cluster_vec_3,0.0020774899332609014
+Hybride,features_raw_type_vec_DEBIT,0.0003320759875439295
+Hybride,cluster_vec_2,0.00025785318875282614
+Hybride,cluster_vec_5,0.00018639791093729663
+Hybride,cluster_vec_6,0.00013316795036875926
+Hybride,cluster_vec_4,6.158653222513965e-05
+Hybride,cluster_vec_invalidValues,0.0
